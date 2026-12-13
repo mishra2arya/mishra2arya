@@ -53,7 +53,7 @@ I enjoy solving problems and turning ideas into working software. My interests a
     <img src="Embedding Based Semantic Search Engine.png" alt="Embedding-Based Semantic Search Engine (RAG)" width="48%" />
   </a>
   <a href="https://github.com/mishra2arya/Real-Time-Content-Moderation-Engine">
-    <img src="Real Time Content Moderation Engine card.png" alt="Real-Time Content Moderation Engine" width="48%" />
+    <img src="Real-Time Moderation Engine card.png" alt="Real-Time Content Moderation Engine" width="48%" />
   </a>
 </p>
 
