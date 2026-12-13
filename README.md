@@ -58,7 +58,7 @@ I enjoy solving problems and turning ideas into working software. My interests a
 </p>
 
 <details>
-<summary><strong>✦ Semantic Search Engine (RAG): features & technical highlights</strong></summary>
+<summary><strong>✦ Embedding Based Semantic Search Engine (RAG): features & technical highlights</strong></summary>
 
 An end-to-end semantic search and retrieval pipeline for unstructured documents.
 
@@ -67,12 +67,12 @@ An end-to-end semantic search and retrieval pipeline for unstructured documents.
 - FastAPI REST APIs returning results in under 80 ms
 - 29% better search relevance than a TF-IDF baseline
 
-[View repository](https://github.com/mishra2arya/SEMANTIC_SEARCH_REPO)
+[View repository](https://github.com/mishra2arya/Embedding-Based-Semantic-Search-Engine)
 
 </details>
 
 <details>
-<summary><strong>✦ Content Moderation Engine: features & technical highlights</strong></summary>
+<summary><strong>✦ Real Time Content Moderation Engine: features & technical highlights</strong></summary>
 
 A real-time system for catching toxic content on high-traffic platforms.
 
@@ -81,7 +81,7 @@ A real-time system for catching toxic content on high-traffic platforms.
 - Handles 1,000+ messages per second at under 48 ms each
 - 91% precision with a false-positive rate below 5%
 
-[View repository](https://github.com/mishra2arya/CONTENT_MODERATION_REPO)
+[View repository](https://github.com/mishra2arya/Real-Time-Content-Moderation-Engine)
 
 </details>
 
