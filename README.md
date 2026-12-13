@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner.png" alt="Arya Mishra, 3rd-year B.Tech CSE (AI and ML) student at LPU" width="100%" />
+  <img src="banner.png" alt="Arya Mishra, 3rd-year B.Tech CSE (AI and ML) student at LPU" width="100%" />
 </p>
 
 <p align="center">
@@ -49,11 +49,11 @@ I enjoy solving problems and turning ideas into working software. My interests a
 ## 📂 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/mishra2arya/SEMANTIC_SEARCH_REPO">
-    <img src="semantic-search-card.png" alt="Embedding-Based Semantic Search Engine (RAG)" width="48%" />
+  <a href="https://github.com/mishra2arya?tab=repositories">
+    <img src="Embedding_Based_Semantic_Search_Engine.png" alt="Embedding-Based Semantic Search Engine (RAG)" width="48%" />
   </a>
-  <a href="https://github.com/mishra2arya/CONTENT_MODERATION_REPO">
-    <img src="content-moderation-card.png" alt="Real-Time Content Moderation Engine" width="48%" />
+  <a href="https://github.com/mishra2arya?tab=repositories">
+    <img src="Real_Time_Content_Moderation_Engine.png" alt="Real-Time Content Moderation Engine" width="48%" />
   </a>
 </p>
 
@@ -67,7 +67,7 @@ An end-to-end semantic search and retrieval pipeline for unstructured documents.
 - FastAPI REST APIs returning results in under 80 ms
 - 29% better search relevance than a TF-IDF baseline
 
-[View repository](https://github.com/mishra2arya/SEMANTIC_SEARCH_REPO)
+[View repository](https://github.com/mishra2arya?tab=repositories)
 
 </details>
 
@@ -81,7 +81,7 @@ A real-time system for catching toxic content on high-traffic platforms.
 - Handles 1,000+ messages per second at under 48 ms each
 - 91% precision with a false-positive rate below 5%
 
-[View repository](https://github.com/mishra2arya/CONTENT_MODERATION_REPO)
+[View repository](https://github.com/mishra2arya?tab=repositories)
 
 </details>
 
