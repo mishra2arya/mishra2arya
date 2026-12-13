@@ -49,11 +49,11 @@ I enjoy solving problems and turning ideas into working software. My interests a
 ## 📂 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/mishra2arya/SEMANTIC_SEARCH_REPO">
-    <img src="semantic-search-card.png" alt="Embedding-Based Semantic Search Engine (RAG)" width="48%" />
+  <a href="https://github.com/mishra2arya/Embedding-Based-Semantic-Search-Engine">
+    <img src="Embedding Based Semantic Search Engine.png" alt="Embedding-Based Semantic Search Engine (RAG)" width="48%" />
   </a>
-  <a href="https://github.com/mishra2arya/CONTENT_MODERATION_REPO">
-    <img src="content-moderation-card.png" alt="Real-Time Content Moderation Engine" width="48%" />
+  <a href="https://github.com/mishra2arya/Real-Time-Content-Moderation-Engine">
+    <img src="Real Time Content Moderation Engine.png" alt="Real-Time Content Moderation Engine" width="48%" />
   </a>
 </p>
 
